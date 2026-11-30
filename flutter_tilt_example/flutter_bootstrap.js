@@ -54,7 +54,7 @@ _flutter.loader.load({
     }
   },
   serviceWorkerSettings: {
-    serviceWorkerVersion: "999196626" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */,
+    serviceWorkerVersion: "4078877810" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */,
   },
   onEntrypointLoaded: async function (engineInitializer) {
     const appRunner = await engineInitializer.initializeEngine();
