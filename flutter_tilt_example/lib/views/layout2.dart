@@ -30,7 +30,6 @@ class TiltExample extends StatelessWidget {
     for (var i = 1; i <= 10; i++) {
       innerBox.add(
         TiltParallax(
-          filterQuality: FilterQuality.low,
           offset: Offset(-20.0 * i, -30.0 * i),
           child: DecoratedBox(
             decoration: BoxDecoration(
@@ -105,7 +104,6 @@ class TiltExample extends StatelessWidget {
     for (var i = 1; i <= 10; i++) {
       innerBox.add(
         TiltParallax(
-          filterQuality: FilterQuality.low,
           offset: Offset(-20.0 * i, -30.0 * i),
           child: DecoratedBox(
             decoration: BoxDecoration(
