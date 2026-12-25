@@ -14,6 +14,10 @@ export const nextConfig = {
   images: {
     unoptimized: true,
   },
+  agentRules: true,
+  experimental: {
+    agentUpgrade: "security",
+  },
 }
 
 export default withNextIntl(nextConfig)

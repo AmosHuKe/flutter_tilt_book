@@ -6,8 +6,8 @@ This is the main documentation website project for Flutter Tilt.
 
 |         | Version  |
 | ------- | -------- |
-| Node.js | v24.14.0 |
-| NPM     | v11.9.0  |
+| Node.js | v26.14.0 |
+| NPM     | v11.21.3 |
 
 ## Documentation
 
