@@ -252,10 +252,10 @@ packages:
     dependency: "direct main"
     description:
       name: flutter_tilt
-      sha256: "2bd3801b1ccbc38414fe0d78c277fdb1a96473c938c60f1b79c5654f3aa7f028"
+      sha256: "7a9e8ebb4a913de1b7725c4c04f6d6f4cede93dddb3997dc9908380be9d6f52d"
       url: "https://pub.dev"
     source: hosted
-    version: "4.1.0"
+    version: "4.1.1"
   flutter_web_plugins:
     dependency: transitive
     description: flutter
